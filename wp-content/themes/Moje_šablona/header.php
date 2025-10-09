@@ -1,4 +1,3 @@
-<?php wp_head(); ?>
 <header>
         
     <div class="wrapper">

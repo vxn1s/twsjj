@@ -1,0 +1,64 @@
+footer {
+    position: relative;
+    background-color: #0a0a23;
+    color: white;
+    overflow: hidden;
+    padding-top: 150px;
+}
+
+.wave-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.wave {
+    position: absolute;
+    width: 200%;
+    height: auto;
+    animation: waveAnimation 10s linear infinite;
+}
+
+.wave2 {
+    animation-duration: 15s;
+    top: 10px;
+}
+
+.wrapper {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.wrapper-content-social a {
+    margin: 0 10px;
+    color: #00ccff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.wrapper-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.wrapper-footer a {
+    color: #cccccc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+@keyframes waveAnimation {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
